@@ -1,0 +1,51 @@
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# .NET / Visual Studio / Rider
+bin/
+obj/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+.idea/
+.vscode/
+
+# Secrets - KHÔNG commit, dùng dotnet user-secrets hoặc biến môi trường thay thế
+backend/BillSplit.Api/appsettings.json
+backend/BillSplit.Api/appsettings.Development.json
+backend/BillSplit.Api/appsettings.*.json
+!backend/BillSplit.Api/appsettings.Example.json
+.env
+.env.*
+
+# SQLite databases
+*.db
+*.db-shm
+*.db-wal
+
+# Flutter / Dart
+.dart_tool/
+.packages
+build/
+.flutter-plugins
+.flutter-plugins-dependencies
+*.iml
+*.lock
+
+# Logs
+*.log
+
+# Local tunnel tools, QR images, APK builds & personal run scripts
+ngrok.exe
+cloudflared.exe
+*.apk
+qr_billsplit_*.png
+run_cloudflare.py
+Chay_App_De_Quet_QR.bat

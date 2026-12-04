@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "3029374747",
+    "project_id": "billsplit-add49",
+    "storage_bucket": "billsplit-add49.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:3029374747:android:b89455bf0f346a8fa9e5be",
+        "android_client_info": {
+          "package_name": "com.billsplit.mobile"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDjONcNGOQo7rhiZeSXppETcGrLcjAjS-4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
